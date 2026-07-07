@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Okaz-Zone - Achat revente et services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">Okaz-Zone</a>
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="produits.html">Produits</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-logo-band">
+          <img src="assets/okaz-zone-logo.png" alt="Okaz-Zone">
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow">Matériel d'occasion sélectionné</p>
+          <h1>Okaz-Zone</h1>
+          <p class="hero-text">Achat, revente et sélection de matériel d’occasion</p>
+          <p class="intro">
+            Hi-fi, home cinéma, hardware PC, multimédia et objets utiles : Okaz-Zone sélectionne
+            du matériel de seconde main avec une approche claire, sérieuse et accessible.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button" href="produits.html">Voir les produits</a>
+            <a class="button outline" href="contact.html">Contacter Okaz-Zone</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-grid">
+        <article class="panel">
+          <h2>Achat et revente</h2>
+          <p>
+            Une sélection de produits d'occasion orientée qualité, usage réel et bon rapport
+            prix/prestations.
+          </p>
+        </article>
+        <article class="panel">
+          <h2>Matériel sélectionné</h2>
+          <p>
+            Des enceintes, éléments home cinéma et produits multimédia présentés avec photos,
+            descriptions et informations utiles avant contact.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section compact">
+      <div class="selector-card">
+        <label for="home-section-select">Explorer une section</label>
+        <select id="home-section-select">
+          <option value="">Sélectionner une section</option>
+          <option value="produits">Produits disponibles</option>
+          <option value="contact">Contact</option>
+        </select>
+        <p id="home-section-description" class="description"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Okaz-Zone - Achat, revente et services de proximité</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
